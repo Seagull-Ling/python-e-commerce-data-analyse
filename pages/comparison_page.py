@@ -88,7 +88,7 @@ def render_comparison_page(df):
             
             st.info(f"时间段 B: {b_start} ~ {b_end}")
     
-    if st.button("开始对比分析", type="primary"):
+    if st.button("开始对比分析"):
         df_a = filter_by_date(df, a_start, a_end)
         df_b = filter_by_date(df, b_start, b_end)
         
